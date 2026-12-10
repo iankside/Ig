@@ -6,6 +6,9 @@
     "orientation": "portrait",
     "platforms": ["android"],
     "newArchEnabled": false,
+    "plugins": [
+      ["expo-build-properties", { "android": { "kotlinVersion": "1.9.25" } }]
+    ],
     "android": {
       "package": "com.tuusuario.igwa",
       "permissions": [
